@@ -8,6 +8,7 @@
 }
 
 @theme {
+  --color-link: #1a64cc;
   /* color */
   --color-paper: #fffefc;
   /* page background */
@@ -44,4 +45,10 @@ body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+h1,
+h2,
+h3 {
+  @apply font-display font-light tracking-tight;
 }
